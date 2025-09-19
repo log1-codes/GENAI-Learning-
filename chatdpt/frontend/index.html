@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>ChatDPT</title>
+  <style>
+    #chat-container::-webkit-scrollbar {
+      display: none;
+    }
+    #chat-container {
+      scrollbar-width: none;
+      -ms-overflow-style: none; 
+    }
+  </style>
+</head>
+<body class="bg-neutral-900 text-white flex flex-col h-screen">
+  
+  <div id="chat-container" class="flex-1 overflow-y-auto container mx-auto max-w-3xl px-4 py-6 space-y-4">
+  </div>
+
+  <div class="bg-neutral-800 p-3">
+    <div class="container mx-auto max-w-3xl px-2">
+      <div class="flex items-end space-x-2">
+        <textarea 
+          class="w-full resize-none outline-0 p-3 rounded-xl bg-neutral-900 text-white"
+          rows="2"
+          id="inputId"
+          placeholder="Type your message..."></textarea>
+        <button 
+        id="ask"
+          class="cursor-pointer hover:bg-gray-300 bg-white px-4 py-2 rounded-full text-black shrink-0">
+          Send
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
